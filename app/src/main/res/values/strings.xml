@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Amphibians</string>
+
+    <string name="error_message">Failed to load amphibians.</string>
+    <string name="retry">Retry</string>
+
+    <string name="loading_message">Loading amphibians…</string>
+</resources>
